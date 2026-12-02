@@ -38,3 +38,4 @@ pytest
 ```
 
 Le route e le relazioni principali sono descritte in [AGENTS.md](AGENTS.md).
+Aggiornamento SonarQube
